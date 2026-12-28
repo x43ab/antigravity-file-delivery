@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer cabinet body with ~10% safe margin -->
+  <rect x="16" y="20" width="96" height="88" rx="16" fill="#1E293B" stroke="#38BDF8" stroke-width="4"/>
+  <!-- Top document peeking into delivery slot -->
+  <path d="M36 30C36 25.5817 39.5817 22 44 22H74L88 36V56H36V30Z" fill="#F8FAFC"/>
+  <path d="M74 22V32C74 34.2091 75.7909 36 78 36H88L74 22Z" fill="#CBD5E1"/>
+  <!-- Document lines -->
+  <rect x="44" y="34" width="22" height="4" rx="2" fill="#0EA5E9"/>
+  <rect x="44" y="43" width="34" height="4" rx="2" fill="#94A3B8"/>
+  <!-- Lower cabinet tray front -->
+  <path d="M16 58H46L52 68H76L82 58H112V92C112 100.837 104.837 108 96 108H32C23.1634 108 16 100.837 16 92V58Z" fill="#0284C7"/>
+  <!-- Tray handle bar -->
+  <rect x="48" y="81" width="32" height="7" rx="3.5" fill="#E0F2FE"/>
+  <!-- Delivery check badge -->
+  <circle cx="96" cy="36" r="14" fill="#10B981" stroke="#F8FAFC" stroke-width="3"/>
+  <path d="M90 36.2L94.2 40.4L102.5 32.1" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-windows:
+    name: Windows Backend, Frontend & Packaging
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Verify pre-built frontend bundle and pure helpers
+        working-directory: web
+        shell: pwsh
+        run: |
+          npm ci
+          npm run typecheck
+          npm run verify
+
+      - name: Rebuild single-file MCP App and re-verify
+        working-directory: web
+        shell: pwsh
+        run: |
+          npm run build
+          npm run verify
+
+      - name: Run Python backend, Win32 safety, MCP stdio, and hook tests
+        shell: pwsh
+        run: |
+          python -W error::ResourceWarning -m unittest discover -s tests -v
+
+      - name: Smoke-test PowerShell 5.1 install, uninstall, and release packaging scripts
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          $tmpPlugin = Join-Path $env:RUNNER_TEMP "fd-plugin-ci"
+          $tmpData = Join-Path $env:RUNNER_TEMP "fd-data-ci"
+          $tmpDist = Join-Path $env:RUNNER_TEMP "fd-dist-ci"
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install_plugin.ps1 -TargetDir $tmpPlugin
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\uninstall_plugin.ps1 -TargetDir $tmpPlugin -DataDir $tmpData -PurgeData
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\package_release.ps1 -OutDir $tmpDist
+          if (-not (Get-ChildItem -LiteralPath $tmpDist -Filter "file-delivery-v*-windows.zip")) {
+            throw "Release ZIP was not generated."
+          }

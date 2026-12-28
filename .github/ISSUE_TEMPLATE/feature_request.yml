@@ -1,0 +1,25 @@
+name: Feature Request
+description: Suggest an enhancement or new capability
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What file delivery workflow problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should the inline card, File Shelf, or hook behave?
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Guardrail check
+      options:
+        - label: Compatible with zero-console-flash Windows execution and strict local safety boundaries

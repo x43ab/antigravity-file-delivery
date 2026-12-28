@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Frontend
+web/node_modules/
+web/dist/
+npm-debug.log*
+
+# Release artifacts
+dist/
+*.zip
+*.sha256
+
+# Runtime ledger & temporary data
+*.jsonl
+*.lock
+*.tmp
+
+# OS / Editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

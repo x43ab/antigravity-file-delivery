@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "file-delivery": {
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/server.py",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

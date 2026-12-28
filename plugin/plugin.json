@@ -1,0 +1,21 @@
+{
+  "name": "file-delivery",
+  "displayName": "交付文件柜",
+  "version": "0.1.0",
+  "description": "Windows local file delivery plugin for Antigravity: inline delivery cards and a searchable file shelf with one-click OS default app open, Explorer reveal & multi-file highlight, clipboard copy, and in-app preview.",
+  "author": {
+    "name": "x43ab",
+    "url": "https://github.com/x43ab"
+  },
+  "homepage": "https://github.com/x43ab/antigravity-file-delivery",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x43ab/antigravity-file-delivery.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开交付文件柜，查看最近生成的成果文件",
+    "把刚才生成的报告和表格汇总成一张交付卡片",
+    "在交付文件柜中筛选最近生成的 Excel 和 PDF 文档"
+  ]
+}
