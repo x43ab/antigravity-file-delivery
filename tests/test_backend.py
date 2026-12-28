@@ -1007,6 +1007,7 @@ class PluginManifestAndEncodingTests(unittest.TestCase):
             REPO_ROOT / "CHANGELOG.md",
             REPO_ROOT / "CONTRIBUTING.md",
             REPO_ROOT / "SECURITY.md",
+            REPO_ROOT / ".gitattributes",
             REPO_ROOT / ".gitignore",
             REPO_ROOT / ".github" / "workflows" / "ci.yml",
             REPO_ROOT / ".github" / "ISSUE_TEMPLATE" / "bug_report.yml",
