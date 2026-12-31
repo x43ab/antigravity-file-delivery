@@ -1,5 +1,9 @@
 # Antigravity File Delivery (`file-delivery` / 交付文件柜)
 
+> **Google Antigravity（反重力）Windows Local File Delivery Plugin** — Open delivered files directly with your system default app (Excel / Word / PDF / Browser) and jump straight to the containing folder in Windows Explorer with exact file highlighting.
+>
+> **反重力插件**：解决交付结果文件无法**直接用默认应用打开**、无法**直接穿透打开文件存放目录**的痛点，零黑框。
+
 <p align="left">
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
 </p>
@@ -19,11 +23,11 @@ A lightweight, zero-dependency **Windows plugin for Google Antigravity** (App & 
 
 ## Why This Exists
 
-When Antigravity delivers local files via `file:///` Markdown links:
-- Clicking a link always opens inside Antigravity's built-in file viewer; Office files (`.xlsx`, `.docx`, `.pptx`) hit a non-previewable placeholder page with no one-click OS default open.
-- Reaching Windows Explorer from chat requires multiple extra clicks (`link → placeholder/viewer → Reveal → double-click`).
+When **Google Antigravity（反重力）** delivers local result files via `file:///` Markdown links on Windows:
+- **Cannot open with system default app（无法直接用默认应用打开）**: Clicking a link always opens inside Antigravity's built-in file viewer; Office files (`.xlsx`, `.docx`, `.pptx`) hit a non-previewable placeholder page instead of launching Excel, Word, or PowerPoint.
+- **Cannot directly open the containing folder（无法直接穿透打开文件存放目录）**: Reaching Windows Explorer from a chat reply takes 3–4 extra clicks (`link → placeholder/viewer → Reveal → double-click`), with no multi-file selection.
 
-**Antigravity File Delivery** bundles a SEP-1865 **MCP App**, a lightweight **`PostToolUse` auto-record hook**, a **Skill**, and a concise **Rule** into one self-contained local plugin:
+If you are looking for a way to **open Antigravity files with the default external app**, **reveal files in Windows Explorer directly from chat**, or manage delivered reports in a persistent shelf, **Antigravity File Delivery** solves it in one zero-dependency local plugin:
 
 | Capability | How It Works |
 | :--- | :--- |

@@ -1,12 +1,14 @@
-# Antigravity File Delivery (`file-delivery` / 交付文件柜)
+# Antigravity File Delivery (`file-delivery` / 反重力交付文件柜)
 
-A lightweight, zero-dependency Windows plugin for Antigravity that solves two
-everyday file delivery gaps:
+A lightweight, zero-dependency Windows plugin for **Google Antigravity（反重力）**
+that solves two everyday file delivery gaps:
 
-1. **Open with OS default app** directly from chat cards or the File Shelf
-   (e.g., `.xlsx` in Excel, `.docx` in Word, `.pdf` in your default viewer).
-2. **Reveal in Windows Explorer** with exact file highlighting (including
-   multi-file same-directory batch selection) and zero console window flashes.
+1. **Open with OS default app（直接用系统默认应用打开）** directly from chat
+   cards or the File Shelf (e.g., `.xlsx` in Excel, `.docx` in Word, `.pdf` in
+   your default viewer).
+2. **Reveal in Windows Explorer（直接穿透打开存放目录）** with exact file
+   highlighting (including multi-file same-directory batch selection) and zero
+   console window flashes.
 
 ## Components Included
 

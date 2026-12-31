@@ -1,10 +1,11 @@
 ---
 name: file-delivery
 description: >-
-  Deliver final result files and folders in Antigravity on Windows using an
-  inline interactive card and the persistent File Shelf (交付文件柜), enabling
-  one-click OS default app opening, Windows Explorer file/batch reveal,
-  clipboard path copy, and in-app preview without console window flashes.
+  Deliver final result files and folders in Google Antigravity (反重力) on Windows
+  using an inline interactive card and the persistent File Shelf (交付文件柜),
+  enabling one-click OS default app opening (直接用系统默认应用打开), Windows
+  Explorer folder/file/batch reveal (直接穿透打开存放目录并高亮选中), clipboard
+  path copy, and in-app preview without console window flashes.
 ---
 
 # File Delivery (`file-delivery`)

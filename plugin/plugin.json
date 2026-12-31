@@ -2,7 +2,7 @@
   "name": "file-delivery",
   "displayName": "交付文件柜",
   "version": "0.1.0",
-  "description": "Windows local file delivery plugin for Antigravity: inline delivery cards and a searchable file shelf with one-click OS default app open, Explorer reveal & multi-file highlight, clipboard copy, and in-app preview.",
+  "description": "Google Antigravity (反重力) Windows local file delivery plugin: inline delivery cards and a searchable File Shelf (交付文件柜) to open result files with the system default app (直接用默认应用打开) and reveal folders in Windows Explorer (直接穿透打开存放目录并高亮选中) with zero console flashes.",
   "author": {
     "name": "x43ab",
     "url": "https://github.com/x43ab"
